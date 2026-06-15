@@ -1,18 +1,25 @@
-# React + Vite
+# Sparkle Books (E-commerce)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Sparkle Books ✨📚
 
-Currently, two official plugins are available:
+> Um e-commerce moderno de livros físicos desenvolvido para portfólio.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📖 Sobre o Projeto
 
-## React Compiler
+O **Sparkle Books** é uma aplicação de loja virtual focada na venda de livros físicos. Este projeto foi desenvolvido com o objetivo de compor meu portfólio pessoal, demonstrando na prática a construção de uma interface de e-commerce e a integração com serviços externos para informações de produtos e logística.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ✨ Funcionalidades Principais
 
-Note: This will impact Vite dev & build performances.
+* **Catálogo Dinâmico:** Listagem de livros com informações detalhadas (capa, autor, sinopse, preço).
+* **Carrinho de Compras:** Adição, remoção e alteração de quantidade de itens, com persistência de dados.
+* **Cálculo de Frete:** Integração em tempo real para calcular prazos e valores de entrega baseados no CEP do usuário.
+* **Simulação de Checkout:** Fluxo de finalização de compra intuitivo.
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologias e Bibliotecas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** ReactJS
+* **Estilização:** TailwindCSS
+* **Integrações e APIs:**
+  * **Informações de Livros:** [Google Books API](https://developers.google.com/books)
+  * **Cálculo de Frete:** [Melhor Envio API](https://docs.melhorenvio.com.br/)
+  * **Pagamentos:** [Stripe API](https://stripe.com/br)
